@@ -6,7 +6,6 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import android.content.Intent
-import androidx.fragment.app.commit
 
 class LibraryFragment : Fragment() {
     override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View? {
@@ -20,10 +19,10 @@ class LibraryFragment : Fragment() {
     }
 
     private fun openPlaylists() {
-        parentFragmentManager.commit {
-            setReorderingAllowed(true)
-            addToBackStack(null)
-            replace(R.id.fragmentContainer, PlaylistFragment())
-        }
+        parentFragmentManager.beginTransaction()
+            .setReorderingAllowed(true)
+            .replace(R.id.fragmentContainer, PlaylistFragment())
+            .addToBackStack(null)
+            .commit()
     }
 }
