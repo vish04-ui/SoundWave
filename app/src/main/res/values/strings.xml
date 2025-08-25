@@ -13,4 +13,5 @@
     <string name="hide">Hide</string>
     <string name="bluetooth">Bluetooth</string>
     <string name="queue">Queue</string>
+    <string name="album_cover">Albumb Cover</string>
 </resources>

@@ -43,6 +43,7 @@ class FullscreenPlayerFragment : Fragment() {
 
         view.findViewById<View>(R.id.ivPlayerBack)?.setOnClickListener { 
             showSystemUI()
+            (activity as? MainActivity)?.showBottomNav()
             parentFragmentManager.popBackStack() 
         }
 
@@ -69,17 +70,20 @@ class FullscreenPlayerFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        hideSystemUI()
+    hideSystemUI()
+    (activity as? MainActivity)?.hideBottomNav()
     }
 
     override fun onResume() {
         super.onResume()
-        hideSystemUI()
+    hideSystemUI()
+    (activity as? MainActivity)?.hideBottomNav()
     }
 
     override fun onPause() {
         super.onPause()
-        showSystemUI()
+    showSystemUI()
+    (activity as? MainActivity)?.showBottomNav()
     }
 
     private fun hideSystemUI() {

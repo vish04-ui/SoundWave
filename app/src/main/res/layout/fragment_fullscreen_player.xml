@@ -10,6 +10,7 @@
         android:id="@+id/ivAlbumBackground"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:contentDescription="@string/album_cover"
         android:scaleType="centerCrop"
         android:src="@drawable/player" />
 
