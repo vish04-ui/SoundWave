@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SoundWave</string>
+    <string name="playlist_1">Playlist 1</string>
+    <string name="back">Back</string>
+    <string name="play">Play</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="default_song_title">Opening</string>
+    <string name="default_artist_name">Ed Sheeran</string>
+    <string name="favorite">Favorite</string>
+    <string name="rewind">Rewind</string>
+    <string name="play_pause">Play/Pause</string>
+    <string name="forward">Forward</string>
+    <string name="hide">Hide</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="queue">Queue</string>
+</resources>

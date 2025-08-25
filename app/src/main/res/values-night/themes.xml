@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SoundWave" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryContainer">@color/primary_color</item>
+        <item name="colorSecondary">@color/primary_color</item>
+        <item name="colorSecondaryContainer">@color/primary</item>
+        <item name="colorTertiary">@color/primary_color</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/playlist_background</item>
+        <item name="colorSurface">@color/playlist_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="materialButtonStyle">@style/Widget.SoundWave.Button</item>
+    </style>
+</resources>

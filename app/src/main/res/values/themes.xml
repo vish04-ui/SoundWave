@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SoundWave" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Override Material baseline (purple) with brand pinks -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryContainer">@color/primary_color</item>
+        <item name="colorSecondary">@color/primary_color</item>
+        <item name="colorSecondaryContainer">@color/primary</item>
+        <item name="colorTertiary">@color/primary_color</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/playlist_background</item>
+        <item name="colorSurface">@color/playlist_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <!-- Default button style -->
+        <item name="materialButtonStyle">@style/Widget.SoundWave.Button</item>
+    </style>
+
+    <style name="Theme.SoundWave" parent="Base.Theme.SoundWave" />
+
+    <style name="Widget.SoundWave.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+    
+    <style name="Theme.SoundWave.NoActionBar" parent="Theme.SoundWave">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Simple transparent active indicator style used directly on BottomNavigationView -->
+    <style name="TransparentActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+
+    <style name="TransparentActiveIndicatorWrapper">
+        <item name="android:background">@drawable/transparent_active_indicator</item>
+    </style>
+</resources>
